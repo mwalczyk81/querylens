@@ -26,7 +26,7 @@ dependencies = [
     "click>=8.5.1",
     "pydantic>=2.14.3",
     "pydantic-settings>=2.16.3",
-    "pyyaml>=6.0.1",
+    "pyyaml>=6.0.4",
     "rich>=13.7.0",
     "structlog>=24.1.0",
     "tenacity>=8.3.0",
@@ -38,15 +38,15 @@ Issues = "https://github.com/mwalczyk81/querylens/issues"
 
 [dependency-groups]
 dev = [
-    "hypothesis>=6.170.15",
+    "hypothesis>=6.170.17",
     "import-linter>=2.17",
     "pip-audit>=2.7.0",
     "pre-commit>=4.7.0",
-    "pyrefly>=1.4.1",
+    "pyrefly>=1.5.0",
     "pytest>=9.2.0",
     "pytest-cov>=5.0.0",
-    "ruff>=0.17.5,<0.18.0",
-    "syrupy>=7.0.2",
+    "ruff>=0.17.6,<0.18.0",
+    "syrupy>=7.0.3",
 ]
 
 [project.scripts]
