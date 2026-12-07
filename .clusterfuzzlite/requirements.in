@@ -1,10 +1,10 @@
 # QueryLens runtime dependencies for ClusterFuzzLite
 azure-cosmos>=4.7.0
-azure-identity>=1.16.0
+azure-identity>=1.27.1
 azure-monitor-query==2.0.0
 click>=8.5.1
 pydantic>=2.14.4
-pydantic-settings>=2.2.0
+pydantic-settings>=2.16.4
 pyyaml>=6.0.4
 rich>=13.7.0
 structlog>=24.1.0
