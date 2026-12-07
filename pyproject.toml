@@ -21,11 +21,11 @@ classifiers = [
 ]
 dependencies = [
     "azure-cosmos>=4.7.0",
-    "azure-identity>=1.27.0",
+    "azure-identity>=1.27.1",
     "azure-monitor-query==2.0.0",
     "click>=8.5.1",
     "pydantic>=2.14.4",
-    "pydantic-settings>=2.16.3",
+    "pydantic-settings>=2.16.4",
     "pyyaml>=6.0.4",
     "rich>=13.7.0",
     "structlog>=24.1.0",
@@ -38,11 +38,11 @@ Issues = "https://github.com/mwalczyk81/querylens/issues"
 
 [dependency-groups]
 dev = [
-    "hypothesis>=6.170.17",
+    "hypothesis>=6.170.28",
     "import-linter>=2.17",
     "pip-audit>=2.7.0",
     "pre-commit>=4.7.0",
-    "pyrefly>=1.5.0",
+    "pyrefly>=1.5.2",
     "pytest>=9.2.0",
     "pytest-cov>=5.0.0",
     "ruff>=0.17.6,<0.18.0",
