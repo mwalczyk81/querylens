@@ -38,14 +38,14 @@ Issues = "https://github.com/mwalczyk81/querylens/issues"
 
 [dependency-groups]
 dev = [
-    "hypothesis>=6.177.1",
+    "hypothesis>=6.177.3",
     "import-linter>=2.18",
     "pip-audit>=2.7.0",
     "pre-commit>=4.7.0",
     "pyrefly>=1.5.3",
     "pytest>=9.2.0",
     "pytest-cov>=5.0.0",
-    "ruff>=0.17.7,<0.18.0",
+    "ruff>=0.17.8,<0.18.0",
     "syrupy>=7.0.4",
 ]
 
